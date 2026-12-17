@@ -1,0 +1,7 @@
+interface:
+  display_name: "ui-master"
+  short_description: "Build, refine, redesign, audit, critique, animate and check web UI"
+  default_prompt: "Use $ui-master check on this screen and report the verdict line."
+
+policy:
+  allow_implicit_invocation: true

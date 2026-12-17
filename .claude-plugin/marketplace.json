@@ -1,0 +1,1 @@
+{"name":"ui-master","description":"ui-master: one skill to build, refine, redesign, audit, critique, animate and check web UI.","owner":{"name":"networklal"},"plugins":[{"name":"ui-master","source":"./plugins/ui-master","description":"Build, refine, redesign, audit, critique and check web front-end UI (.tsx, .jsx, .html, .css) with phone and desktop screenshot checks."}]}
